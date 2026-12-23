@@ -1,4 +1,4 @@
-# Olive Oil Multivariate Analysis
+# 🫒 Olive Oil Multivariate Analysis
 
 Can the region an Italian olive oil comes from be recovered from its fatty acid profile alone? Multivariate analysis of 572 oils described by eight fatty acids, using pairwise Hotelling's T-squared tests, discriminant analysis and two clustering methods.
 
